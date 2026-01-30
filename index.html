@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Sasha Magic Hut</title>
+    <meta name="description"
+        content="Welcome to Sasha Magic Hut. The best place in Kanthale for Cool Drinks, Ice Creams, Cakes, and Chocolates.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Sasha <span>Magic Hut</span></a>
+            <div class="nav-right">
+                <ul class="desktop-nav">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+        <div class="mobile-nav-content">
+            <span class="close-mobile-nav" id="close-mobile-nav">&times;</span>
+            <ul class="mobile-nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <img src="images/hero.png" alt="Sasha Magic Hut">
+            <div class="overlay"></div>
+        </div>
+        <div class="hero-content container">
+            <h1 class="fade-in-up">Welcome to <span class="highlight">Sasha Magic Hut</span></h1>
+            <p class="fade-in-up delay-1">Where Magic Meets Taste. Experience Kanthale's finest treats.</p>
+            <div class="location-badge fade-in-up delay-2">
+                <i class="fas fa-map-pin"></i> In front of Kanthale Bus Stand, Kanthale
+            </div>
+            <div class="hero-btns fade-in-up delay-2">
+                <a href="menu.html" class="btn">View Menu</a>
+                <a href="contact.html" class="btn btn-outline"
+                    style="margin-left: 10px; border-color:white; color:white;">Find Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Categories (Teaser) -->
+    <section class="section-padding" style="background: var(--bg-color);">
+        <div class="container">
+            <h2 class="section-title text-center scroll-reveal">Our Specialties</h2>
+            <div class="menu-grid">
+                <div class="menu-item scroll-reveal delay-1">
+                    <img src="images/chilled_header.png" alt="Cool Drinks">
+                    <div class="menu-info">
+                        <h3>Cool Drinks</h3>
+                        <p>Refreshing mojitos and fruit blends.</p>
+                    </div>
+                </div>
+                <div class="menu-item scroll-reveal delay-2">
+                    <img src="images/espresso_header.png" alt="Ice Cream">
+                    <div class="menu-info">
+                        <h3>Ice Creams</h3>
+                        <p>Rich and creamy flavors.</p>
+                    </div>
+                </div>
+                <div class="menu-item scroll-reveal delay-3">
+                    <img src="images/croissant.png" alt="Cakes">
+                    <div class="menu-info">
+                        <h3>Cakes & Choco</h3>
+                        <p>Decadent desserts for every occasion.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-2 scroll-reveal">
+                <a href="menu.html" class="btn btn-outline">See Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section-padding" style="background: var(--dark-bg);">
+        <div class="container">
+            <h2 class="section-title text-center scroll-reveal">Customer Reviews</h2>
+            <p class="text-center" style="color:#aaa; margin-bottom: 40px;">See what our "supiri" customers are saying!
+            </p>
+
+            <div class="reviews-grid" id="reviews-container">
+                <!-- Reviews injected by JS -->
+            </div>
+
+            <!-- Review Form -->
+            <div class="review-form-container scroll-reveal delay-1">
+                <h3>Rate Your Experience</h3>
+                <form id="review-form">
+                    <div class="form-group">
+                        <input type="text" id="reviewer-name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="reviewer-rating">
+                            <option value="5">⭐⭐⭐⭐⭐ (Supiri!)</option>
+                            <option value="4">⭐⭐⭐⭐ (Good)</option>
+                            <option value="3">⭐⭐⭐ (Okay)</option>
+                            <option value="2">⭐⭐ (Needs Improvement)</option>
+                            <option value="1">⭐ (Bad)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="reviewer-comment" rows="3" placeholder="Write your comment..."
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Submit Review</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>Sasha Magic Hut</h3>
+                <p>Taste the Magic in every bite.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-info">
+                <h4>Visit Us</h4>
+                <p><i class="fas fa-map-marker-alt"></i> In front of Kanthale Bus Stand, Kanthale</p>
+                <p><i class="fas fa-phone"></i> +94 77 123 4567</p>
+                <p><i class="fas fa-clock"></i> Open Daily: 8am - 10pm</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2024 Sasha Magic Hut. All Rights Reserved.</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

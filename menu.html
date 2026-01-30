@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Sasha Magic Hut</title>
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Sasha <span>Magic Hut</span></a>
+            <div class="nav-right">
+                <ul class="desktop-nav">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html" class="active">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="cart-icon" onclick="toggleCart()">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span id="cart-count">0</span>
+                </div>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+        <div class="mobile-nav-content">
+            <span class="close-mobile-nav" id="close-mobile-nav">&times;</span>
+            <ul class="mobile-nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="hero-bg">
+            <img src="images/hero.png" alt="Menu">
+            <div class="overlay"></div>
+        </div>
+        <div class="hero-content container">
+            <h1 class="fade-in-up">Our Magic Menu</h1>
+            <p class="fade-in-up delay-1">Explore our delicious range of treats</p>
+        </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section id="catalog" class="catalog section-padding">
+        <div class="container">
+
+            <!-- Search & Filter -->
+            <div class="menu-controls scroll-reveal">
+                <div class="search-bar-container">
+                    <input type="text" id="search-input" placeholder="Search for items...">
+                    <button id="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+
+                <div class="category-filter">
+                    <button class="filter-btn active" data-category="all">All</button>
+                    <button class="filter-btn" data-category="cool-drinks">Cool Drinks</button>
+                    <button class="filter-btn" data-category="ice-cream">Ice Creams</button>
+                    <button class="filter-btn" data-category="cake">Cakes</button>
+                    <button class="filter-btn" data-category="chocolate">Chocolates</button>
+                </div>
+            </div>
+
+            <!-- Items Grid -->
+            <div class="menu-grid" id="menu-container">
+                <!-- Items will be injected here by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Order</h3>
+            <span class="close-cart" onclick="toggleCart()">&times;</span>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart Items -->
+            <div class="empty-cart-msg">Your cart is empty.</div>
+        </div>
+        <div class="cart-footer">
+            <div class="total-row">
+                <span>Total:</span>
+                <span id="cart-total">LKR 0.00</span>
+            </div>
+            <button class="btn btn-block" onclick="checkout()">Checkout (Print Bill)</button>
+        </div>
+    </div>
+    <div class="cart-overlay" onclick="toggleCart()"></div>
+
+    <!-- Contact & Footer -->
+    <section class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>Sasha Magic Hut</h3>
+                <p>Taste the Magic in every bite.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-info">
+                <h4>Visit Us</h4>
+                <p><i class="fas fa-map-marker-alt"></i> In front of Kanthale Bus Stand, Kanthale</p>
+                <p><i class="fas fa-phone"></i> +94 77 123 4567</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2024 Sasha Magic Hut. All Rights Reserved.</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

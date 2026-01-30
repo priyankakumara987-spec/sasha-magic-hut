@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Sasha Magic Hut</title>
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Sasha <span>Magic Hut</span></a>
+            <div class="nav-right">
+                <ul class="desktop-nav">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+        <div class="mobile-nav-content">
+            <span class="close-mobile-nav" id="close-mobile-nav">&times;</span>
+            <ul class="mobile-nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="hero-bg">
+            <img src="images/tea_header.png" alt="Contact Us">
+            <div class="overlay"></div>
+        </div>
+        <div class="hero-content container">
+            <h1 class="fade-in-up">Contact Us</h1>
+            <p class="fade-in-up delay-1">We'd love to see you!</p>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <section class="section-padding">
+        <div class="container about-grid">
+            <div class="contact-info scroll-reveal">
+                <h2>Visit Us</h2>
+                <div class="divider"
+                    style="width: 60px; height: 3px; background: var(--primary-color); margin-bottom: 20px;"></div>
+                <p style="font-size: 1.2rem; margin-bottom: 20px;">
+                    <i class="fas fa-map-pin" style="color:var(--primary-color); width:25px;"></i> In front of Kanthale
+                    Bus Stand, Kanthale
+                </p>
+                <p style="font-size: 1.2rem; margin-bottom: 20px;">
+                    <i class="fas fa-phone" style="color:var(--primary-color); width:25px;"></i> +94 77 123 4567
+                </p>
+                <p style="font-size: 1.2rem; margin-bottom: 20px;">
+                    <i class="fas fa-envelope" style="color:var(--primary-color); width:25px;"></i>
+                    hello@sashamagichut.lk
+                </p>
+                <p style="font-size: 1.2rem;">
+                    <i class="fas fa-clock" style="color:var(--primary-color); width:25px;"></i> Open Daily: 8:00 AM -
+                    10:00 PM
+                </p>
+            </div>
+
+            <div class="review-form-container scroll-reveal delay-1" style="margin:0;">
+                <h3>Get in Touch</h3>
+                <form>
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email">
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="4" placeholder="Your Message"></textarea>
+                    </div>
+                    <button type="button" class="btn" onclick="alert('Message Sent (Demo)')">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>Sasha Magic Hut</h3>
+                <p>Taste the Magic in every bite.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-info">
+                <h4>Visit Us</h4>
+                <p><i class="fas fa-map-marker-alt"></i> In front of Kanthale Bus Stand, Kanthale</p>
+                <p><i class="fas fa-phone"></i> +94 77 123 4567</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2024 Sasha Magic Hut. All Rights Reserved.</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

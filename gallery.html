@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Sasha Magic Hut</title>
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Sasha <span>Magic Hut</span></a>
+            <div class="nav-right">
+                <ul class="desktop-nav">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+        <div class="mobile-nav-content">
+            <span class="close-mobile-nav" id="close-mobile-nav">&times;</span>
+            <ul class="mobile-nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="hero-bg">
+            <img src="images/chilled_header.png" alt="Gallery">
+            <div class="overlay"></div>
+        </div>
+        <div class="hero-content container">
+            <h1 class="fade-in-up">Gallery</h1>
+            <p class="fade-in-up delay-1">A glimpse into our magic</p>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="menu-grid">
+                <div class="menu-item scroll-reveal">
+                    <img src="images/cappuccino.png" alt="Coffee Art">
+                </div>
+                <div class="menu-item scroll-reveal delay-1">
+                    <img src="images/chilled_header.png" alt="Cool Drinks">
+                </div>
+                <div class="menu-item scroll-reveal delay-2">
+                    <img src="images/croissant.png" alt="Pastries">
+                </div>
+                <div class="menu-item scroll-reveal">
+                    <img src="images/espresso_header.png" alt="Espresso">
+                </div>
+                <div class="menu-item scroll-reveal delay-1">
+                    <img src="images/tea_header.png" alt="Teas">
+                </div>
+                <div class="menu-item scroll-reveal delay-2">
+                    <img src="images/hero.png" alt="Interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>Sasha Magic Hut</h3>
+                <p>Taste the Magic in every bite.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-info">
+                <h4>Visit Us</h4>
+                <p><i class="fas fa-map-marker-alt"></i> In front of Kanthale Bus Stand, Kanthale</p>
+                <p><i class="fas fa-phone"></i> +94 77 123 4567</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2024 Sasha Magic Hut. All Rights Reserved.</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
